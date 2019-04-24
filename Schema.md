@@ -22,6 +22,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `user_id` | integer | not null, indexed, foreign key
+| `team_id` | integer | not null, indexed, foreign key
 | `description` | text | |
 | `due_date` | datetime | |
 | `created_at` | datetime | not null
@@ -29,6 +30,7 @@
 
 
 * project "belongs to" a user (owner)
+* a project "has many" tasks
 
 ## `tasks`
 
@@ -53,5 +55,8 @@
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `user_id` | integer | not null, indexed, foreign key
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
 
 * team has many users
