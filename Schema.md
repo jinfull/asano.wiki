@@ -13,7 +13,8 @@
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
-* user belongs to a team, can make this optional or required after first-time log-in
+* user "belongs to" a team, can make this optional or required after first-time log-in
+* user "has many" tasks
 
 ## `projects`
 
@@ -23,8 +24,11 @@
 | `user_id` | integer | not null, indexed, foreign key
 | `description` | text | |
 | `due_date` | datetime | |
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
 
-* depending on desired functionality, a project could "belong to" a user (owner)
+
+* project "belongs to" a user (owner)
 
 ## `tasks`
 
@@ -35,12 +39,13 @@
 | `project_id` | integer | not null, indexed, foreign key
 | `description` | text | |
 | `due_date` | datetime | |
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
 
 
-
-* tasks belong to a project (can't have a free floating task)
-* tasks can optionally have an assignee
-* tasks can "have many" subtasks (bonus feature?)
+* tasks "belong to" a project (can't have a free floating task)
+* tasks "belong to" a user (assignee)
+* tasks "has many" subtasks (might be out of scope / bonus feature)
 
 ## `teams`
 
