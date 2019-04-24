@@ -24,6 +24,7 @@
 | `owner_id` | integer | not null, indexed, foreign key
 | `team_id` | integer | not null, indexed, foreign key
 | `name` | string | not null
+| `completed` | boolean | not null
 | `description` | text | |
 | `due_date` | datetime | |
 | `created_at` | datetime | not null
@@ -41,6 +42,8 @@
 | `creator_id` | integer | not null, indexed, foreign key
 | `assignee_id` | integer | indexed, foreign key
 | `project_id` | integer | not null, indexed, foreign key
+| `name` | string | not null
+| `completed` | boolean | not null
 | `description` | text | |
 | `due_date` | datetime | |
 | `created_at` | datetime | not null
