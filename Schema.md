@@ -21,7 +21,7 @@
 | column_name | data_type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
-| `user_id` | integer | not null, indexed, foreign key
+| `owner_id` | integer | not null, indexed, foreign key
 | `team_id` | integer | not null, indexed, foreign key
 | `name` | string | not null
 | `description` | text | |
