@@ -23,6 +23,7 @@
 | `id` | integer | not null, unique, primary key
 | `user_id` | integer | not null, indexed, foreign key
 | `team_id` | integer | not null, indexed, foreign key
+| `name` | string | not null
 | `description` | text | |
 | `due_date` | datetime | |
 | `created_at` | datetime | not null
@@ -37,7 +38,8 @@
 | column_name | data_type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
-| `user_id` | integer | indexed, foreign key
+| `creator_id` | integer | not null, indexed, foreign key
+| `assignee_id` | integer | indexed, foreign key
 | `project_id` | integer | not null, indexed, foreign key
 | `description` | text | |
 | `due_date` | datetime | |
@@ -54,6 +56,7 @@
 | column_name | data_type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
+| `name` | string | not null
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
