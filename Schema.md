@@ -52,6 +52,7 @@
 
 * tasks "belong to" a project (can't have a free floating task)
 * tasks "belong to" a user (assignee)
+* tasks "belong to" a user (creator)
 * tasks "has many" subtasks (might be out of scope / bonus feature)
 
 ## `teams`
