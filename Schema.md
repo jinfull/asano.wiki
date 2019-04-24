@@ -1,11 +1,11 @@
 ## `users`
 
-| column_name | data_type |  
-| --- | --- |
-| `id` | integer |
-| `username` | string |
-| `email` | string |
-| `password_digest` | string |
-| `session_token` | string |
-| `created_at` | datetime |
-| `updated_at` | datetime |
+| column_name | data_type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key
+| `username` | string | not null, indexed, unique
+| `email` | string | not null, indexed, unique
+| `password_digest` | string | not null
+| `session_token` | string | not null, indexed, unique
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
