@@ -1,6 +1,6 @@
 ## `users`
 
-| Command | Description |
+| column_name | data_type | 
 | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| `id` | integer |
+| `username` | string |
