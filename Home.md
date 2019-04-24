@@ -1,8 +1,6 @@
-Welcome to the Asano wiki page!
+# Welcome to the Asano wiki page!
 
-***
-
-# Asano Design Documents
+## Asano Design Documents
 
 ***
 
