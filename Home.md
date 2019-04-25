@@ -6,6 +6,6 @@ Asano Live Demo
 
 * MVP List
 * [Schema](https://github.com/jinfull/asano/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/jinfull/asano/wiki/Sample-State)
 * Frontend Routes and Components
 * Backend Routes
