@@ -1,57 +1,70 @@
 ```js
+
 {
   entities: {
-    chirps: {
+    projects: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: "Develop continuous integration tests for mobile apps",
+        owner_id: 11,
+        team_id: 4
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        name: "Double marketing initiatives for EMEA region",
+        owner_id: 6,
+        team_id: 7
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        name: "Reach 50% market cap internationally through product localization efforts",
+        owner_id: 25,
+        team_id: 2
       }
     },
+
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        email: "jeffhornacek@mycorp.com"
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        email: "johnstockton@mycorp.com"
       }
     },
-    chirpLikes: {
+
+    tasks: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        id: 10,
+        project_id: 1,
+        assignee_id: 13,
+        due_date: 2019-06-31
       },
       11: {
-        likerId: 25,
-        chirpId: 1,
+        id: 11,
+        project_id: 1,
+        assignee_id: 25,
+        due_date: 2020-01-15
       },
       12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+        id: 12,
+        project_id: 3,
+        assignee_id: 43,
+        due_date: 2019-05-31
+      }
     }
+
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Project name cannot be blank"],
+    projectForm: ["Project name cannot be blank"],
   },
+
   session: { currentUserId: 25 }
 }
