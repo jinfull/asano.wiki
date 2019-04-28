@@ -1,6 +1,6 @@
 ## Main Component Organization
 * Root
-* * App
+  * App
 * * * Mainbar
 * * * Navbar
 * * * Main component
