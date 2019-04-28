@@ -25,7 +25,7 @@
 | `name` | string | not null
 | `completed` | boolean | not null
 | `description` | text | |
-| `due_date` | datetime | |
+| `due_date` | date | |
 
 
 * project "belongs to" a user (owner)
@@ -42,7 +42,7 @@
 | `name` | string | not null
 | `completed` | boolean | not null
 | `description` | text | |
-| `due_date` | datetime | |
+| `due_date` | date | |
 
 
 * tasks "belong to" a project (can't have a free floating task)
