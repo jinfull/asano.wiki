@@ -1,6 +1,13 @@
 ## Main Component Organization
 * Root
   * App
-* * * Mainbar
-* * * Navbar
-* * * Main component
+    * Navbar
+    * Sidebar
+    * Main component
+
+## Main Components
+* `/` Home page
+* `sign-up` Sign Up
+  * `SessionForm`
+* `sign-in` Sign In
+  * `SessionForm`
