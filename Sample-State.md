@@ -26,10 +26,12 @@
     users: {
       11: {
         id: 11,
+        first_name: "Jeff"
         email: "jeffhornacek@mycorp.com"
       },
       25: {
         id: 25,
+        first_name: "John"
         email: "johnstockton@mycorp.com"
       }
     },
