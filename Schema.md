@@ -13,7 +13,6 @@
 
 
 * user "belongs to" a team, can make this optional or required after first-time log-in
-* user "has many" tasks
 
 ## `projects`
 
@@ -29,7 +28,7 @@
 
 
 * project "belongs to" a user (owner)
-* a project "has many" tasks
+* project "belongs to" a team
 
 ## `tasks`
 
@@ -57,6 +56,3 @@
 | `id` | integer | not null, unique, primary key
 | `name` | string | not null
 
-
-* team "has many" users
-* team "has many" projects
