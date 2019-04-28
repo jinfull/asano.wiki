@@ -17,7 +17,7 @@
 
 ## `projects`
 
-| column_name | data_type | details |
+| column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `owner_id` | integer | not null, indexed, foreign key
@@ -33,7 +33,7 @@
 
 ## `tasks`
 
-| column_name | data_type | details |
+| column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `creator_id` | integer | not null, indexed, foreign key
@@ -52,7 +52,7 @@
 
 ## `teams`
 
-| column_name | data_type | details |
+| column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `name` | string | not null
