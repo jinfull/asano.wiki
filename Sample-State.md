@@ -39,20 +39,32 @@
     tasks: {
       10: {
         id: 10,
-        project_id: 1,
+        creator_id: 2,
         assignee_id: 13,
+        project_id: 2,
+        name: "Onboard EMEA consulting contractors",
+        completed: true,
+        description: "We need to onboard these contractors ASAP",
         due_date: 2019-06-31
       },
       11: {
         id: 11,
-        project_id: 1,
+        creator_id: 25,
         assignee_id: 25,
+        project_id: 1,
+        name: "Investigate Jenkins build failures",
+        completed: false,
+        description: "Strange build failures on Jenkins, we need to contact our system admin.",
         due_date: 2020-01-15
       },
       12: {
         id: 12,
-        project_id: 3,
+        creator_id: 14,
         assignee_id: 43,
+        project_id: 3,
+        name: "Translate app content to Portuguese",
+        completed: true,
+        description: "We have 20% market share in Portugal, pushing Portuguese localization efforts will have an estimated +30% impact on market share.",
         due_date: 2019-05-31
       }
     }
