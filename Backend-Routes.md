@@ -4,6 +4,7 @@
 ## API Endpoints
 ### users
 * `POST /api/users` sign up
+* `GET /api/users/:id` return user profile page with `id`
 
 ### sessions
 * `POST /api/session` sign in
@@ -11,10 +12,16 @@
 
 ### projects
 * `GET /api/projects` returns all of the current user's projects
-* `GET /api/projects/:id` returns all project info (name, due_date, tasks) with `id`
+* `GET /api/projects/:id` returns project info page with `id`
 * `POST /api/projects` creates a project
 * `PATCH /api/projects/:id` updates project with `id`
 * `DELETE /api/projects/:id` deletes project with `id`
 
-
 ### tasks
+* `POST /api/projects/:id/tasks` creates task nested under project with `id`
+* `GET /api/tasks/:id` returns all task info page with `id`
+* `PATCH /api/tasks/:id` updates task with `id`
+* `DELETE /api/tasks/:id` deletes task with `id`
+
+### teams
+* `POST /api/teams` creates team
