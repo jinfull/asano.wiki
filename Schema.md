@@ -1,6 +1,6 @@
 ## `users`
 
-| column_name | data_type | details |
+| column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `team_id` | integer | not null
@@ -10,8 +10,7 @@
 | `last_name` | string | not null
 | `password_digest` | string | not null
 | `session_token` | string | not null, indexed, unique
-| `created_at` | datetime | not null
-| `updated_at` | datetime | not null
+
 
 * user "belongs to" a team, can make this optional or required after first-time log-in
 * user "has many" tasks
@@ -27,8 +26,6 @@
 | `completed` | boolean | not null
 | `description` | text | |
 | `due_date` | datetime | |
-| `created_at` | datetime | not null
-| `updated_at` | datetime | not null
 
 
 * project "belongs to" a user (owner)
@@ -46,8 +43,6 @@
 | `completed` | boolean | not null
 | `description` | text | |
 | `due_date` | datetime | |
-| `created_at` | datetime | not null
-| `updated_at` | datetime | not null
 
 
 * tasks "belong to" a project (can't have a free floating task)
@@ -61,8 +56,6 @@
 | --- | --- | --- |
 | `id` | integer | not null, unique, primary key
 | `name` | string | not null
-| `created_at` | datetime | not null
-| `updated_at` | datetime | not null
 
 
 * team "has many" users
