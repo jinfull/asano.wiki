@@ -8,4 +8,4 @@ Asano Live Demo
 * [Schema](https://github.com/jinfull/asano/wiki/Schema)
 * [Sample State](https://github.com/jinfull/asano/wiki/Sample-State)
 * Frontend Routes and Components
-* Backend Routes
+* [Backend Routes](https://github.com/jinfull/asano/wiki/Backend-Routes)
