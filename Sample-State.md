@@ -2,37 +2,39 @@
 
 {
   entities: {
-    projects: {
-      1: {
-        id: 1,
-        name: "Develop continuous integration tests for mobile apps",
-        owner_id: 11,
-        team_id: 4
-      },
-      2: {
-        id: 2,
-        name: "Double marketing initiatives for EMEA region",
-        owner_id: 6,
-        team_id: 7
-      },
-      3: {
-        id: 3,
-        name: "Reach 50% market cap internationally through product localization efforts",
-        owner_id: 25,
-        team_id: 2
-      }
-    },
-
     users: {
       11: {
         id: 11,
-        first_name: "Jeff"
+        team_id: 5,
+        first_name: "Jeff",
         email: "jeffhornacek@mycorp.com"
       },
       25: {
         id: 25,
-        first_name: "John"
+        team_id: 2,
+        first_name: "John",
         email: "johnstockton@mycorp.com"
+      }
+    },
+
+    projects: {
+      1: {
+        id: 1,
+        owner_id: 11,
+        name: "Develop continuous integration tests for mobile apps",
+        team_id: 4
+      },
+      2: {
+        id: 2,
+        owner_id: 6,
+        name: "Double marketing initiatives for EMEA region",
+        team_id: 7
+      },
+      3: {
+        id: 3,
+        owner_id: 25,
+        name: "Reach 50% market cap internationally through product localization efforts",
+        team_id: 2
       }
     },
 
@@ -68,7 +70,6 @@
         due_date: 2019-05-31
       }
     }
-
   },
 
   ui: {
