@@ -62,8 +62,8 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
-    projectForm: ["Project name cannot be blank"],
+    session: ["Incorrect username/password combination"],
+    project: ["Project name cannot be blank"],
   },
 
   session: { currentUserId: 25 }
