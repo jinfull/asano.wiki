@@ -1,7 +1,5 @@
 Welcome to the Asano wiki!
 
-# Asano Design Documents
-
 Asano Live Demo
 
 * [MVP List](https://github.com/jinfull/asano/wiki/MVP-List)
