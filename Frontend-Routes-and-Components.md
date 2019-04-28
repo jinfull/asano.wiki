@@ -1,1 +1,6 @@
-This is my page for frontend routes and components.
+## Main Component Organization
+* Root
+* * App
+* * * Mainbar
+* * * Navbar
+* * * Main component
