@@ -31,7 +31,7 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 
 ## 5. Teams (2 days)
 * Create teams
-* Add team members
+* View team members
 * Adequate styling
 * Smooth, bug-free navigation
 
