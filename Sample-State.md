@@ -6,14 +6,18 @@
       11: {
         id: 11,
         team_id: 5,
+        username: "jhornacek",
+        email: "jeffhornacek@mycorp.com",
         first_name: "Jeff",
-        email: "jeffhornacek@mycorp.com"
+        last_name: "Hornacek"
       },
       25: {
         id: 25,
         team_id: 2,
+        username: "jstockton",
+        email: "johnstockton@mycorp.com",
         first_name: "John",
-        email: "johnstockton@mycorp.com"
+        last_name: "Stockton"
       }
     },
 
