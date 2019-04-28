@@ -21,20 +21,29 @@
       1: {
         id: 1,
         owner_id: 11,
+        team_id: 4,
         name: "Develop continuous integration tests for mobile apps",
-        team_id: 4
+        completed: false,
+        description: "As part of the push to full Scrum, we need to be able to have automated CI testing",
+        due_date: 2021-11-01
       },
       2: {
         id: 2,
         owner_id: 6,
+        team_id: 7,
         name: "Double marketing initiatives for EMEA region",
-        team_id: 7
+        completed: false,
+        description: null,
+        due_date: 2020-03-15
       },
       3: {
         id: 3,
         owner_id: 25,
-        name: "Reach 50% market cap internationally through product localization efforts",
-        team_id: 2
+        team_id: 2,
+        name: "Reach 50% market cap internationally",
+        completed: false,
+        description: "We need to increase our market cap by pushing our localization efforts.",
+        due_date: 2019-08-01
       }
     },
 
@@ -46,7 +55,7 @@
         project_id: 2,
         name: "Onboard EMEA consulting contractors",
         completed: true,
-        description: "We need to onboard these contractors ASAP",
+        description: null,
         due_date: 2019-06-31
       },
       11: {
