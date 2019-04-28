@@ -25,3 +25,4 @@
 
 ### teams
 * `POST /api/teams` creates team
+* `GET /api/teams/:id` returns team page with `id`
