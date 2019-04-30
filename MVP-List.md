@@ -1,6 +1,6 @@
 Asano is a project management tool inspired by Asana. Users will be able to create and assign projects and tasks for scheduled project completion.
 
-## 1. New account creation, login, and guest/demo login (1.5 days)
+## 1. User Authentication (1.5 days)
 * Users can sign up
 * Users can login
 * Users can login with a demo account
