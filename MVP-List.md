@@ -5,8 +5,6 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 * Users can login
 * Users can login with a demo account
 * Users can logout
-* Adequate styling
-* Smooth, bug-free navigation
 
 ## 2. Hosting on Heroku (0.5 days)
 
@@ -16,8 +14,6 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 * Mark project complete
 * Edit project name or description
 * Change project due date
-* Adequate styling
-* Smooth, bug-free navigation
 
 ## 4. Tasks (2.5 days) 
 * Create tasks under a project
@@ -26,20 +22,14 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 * Edit task name or description
 * Change task due date
 * Delete task
-* Adequate styling
-* Smooth, bug-free navigation
 
 ## 5. Teams (1 days)
 * Create teams
 * View team members
-* Adequate styling
-* Smooth, bug-free navigation
 
 ## 6. User Profile (1.5 days)
 * View profile information (name, team)
 * View owned projects 
 * View assigned tasks
-* Adequate styling
-* Smooth, bug-free navigation
 
 ## 7. Production Readme (0.5 days)
