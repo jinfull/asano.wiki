@@ -12,16 +12,17 @@
 * `/sign-in` Sign In
   * SessionForm
 
-* `/` Home page (not logged in)
+* `/` Splash page (not logged in)
   * Splash
 
 * `/` Home page (logged in)
   * Home
 
 * `/projects/:id` Project page
+  * TaskIndex
 
-
-* `/projects/:id/tasks/:id` Task page
-
+* `/tasks/:id` Task page
+  * TaskIndexItem
 
 * `/teams/:id` Team page
+  * TeamShow
