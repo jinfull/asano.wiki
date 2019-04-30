@@ -12,7 +12,7 @@
 | `session_token` | string | not null, indexed, unique
 
 
-* user "belongs to" a team, can make this optional or required after first-time log-in
+* user "belongs to" a team
 
 ## `projects`
 
