@@ -26,3 +26,7 @@
 ### teams
 * `POST /api/teams` creates team
 * `GET /api/teams/:id` returns team page with `id`
+
+### team_members
+* `POST /api/team_members` creates a team_member
+* `DELETE /api/team_members` removes a team_member
