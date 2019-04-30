@@ -11,7 +11,6 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 ## 3. Projects (2.5 days) 
 * Create projects
 * View index of owned projects
-* Mark project complete
 * Edit project name or description
 * Change project due date
 
@@ -26,10 +25,11 @@ Asano is a project management tool inspired by Asana. Users will be able to crea
 ## 5. Teams (1 days)
 * Create teams
 * View team members
+* Add team members after create
 
 ## 6. User Profile (1.5 days)
 * View profile information (name, team)
-* View owned projects 
+* View owned projects
 * View assigned tasks
 
 ## 7. Production Readme (0.5 days)
