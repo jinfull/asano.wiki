@@ -11,8 +11,7 @@
 | `password_digest` | string | not null
 | `session_token` | string | not null, indexed, unique
 
-
-* user "belongs to" a team
+* `team_id` references `teams`
 
 ## `projects`
 
@@ -27,8 +26,8 @@
 | `due_date` | date | |
 
 
-* project "belongs to" a user (owner)
-* project "belongs to" a team
+* `owner_id` references `users`
+* `team_id` references `teams`
 
 ## `tasks`
 
@@ -44,10 +43,9 @@
 | `due_date` | date | |
 
 
-* tasks "belong to" a project (can't have a free floating task)
-* tasks "belong to" a user (assignee)
-* tasks "belong to" a user (creator)
-
+* `creator_id` references `users`
+* `assignee_id` references `users`
+* `project_id` references `projects`
 
 ## `teams`
 
