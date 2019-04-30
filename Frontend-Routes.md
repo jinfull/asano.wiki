@@ -12,22 +12,16 @@
 * `/sign-in` Sign In
   * SessionForm
 
-* `/` Home page
-  * Sidebar
-  * Navbar
-  * Main
+* `/` Home page (not logged in)
+  * Splash
 
-* `/projects/:id` Projects page
-  * Sidebar
-  * Navbar
-  * Main
+* `/` Home page (logged in)
+  * Home
 
-* `/projects/:id/tasks/:id` Tasks page
-  * Sidebar
-  * Navbar
-  * Main
+* `/projects/:id` Project page
 
-* `/teams/:id` Teams page
-  * Sidebar
-  * Navbar
-  * Main
+
+* `/projects/:id/tasks/:id` Task page
+
+
+* `/teams/:id` Team page
