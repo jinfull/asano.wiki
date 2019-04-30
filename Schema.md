@@ -54,3 +54,12 @@
 | `id` | integer | not null, unique, primary key
 | `name` | string | not null
 
+## `team_members`
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, unique, primary key
+| `member_id` | integer | not null
+| `team_id` | integer | not null
+
+* `member_id` references `users`
+* `team_id` references `teams`
