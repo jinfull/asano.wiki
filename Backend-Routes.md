@@ -4,7 +4,6 @@
 ## API Endpoints
 ### users
 * `POST /api/users` sign up
-* `GET /api/users/:id` return user profile page with `id`
 
 ### sessions
 * `POST /api/session` sign in
