@@ -6,10 +6,10 @@
     * `Main`
 
 ## Main Components
-* `sign-up` Sign Up
+* `/sign-up` Sign Up
   * `SessionForm`
 
-* `sign-in` Sign In
+* `/sign-in` Sign In
   * `SessionForm`
 
 * `/` Home page
