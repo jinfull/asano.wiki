@@ -1,6 +1,6 @@
 Welcome to the Asano wiki!
 
-Check out the live app [here](http://www.asano.herokuapp.com/).
+Check out the live app [here](http://www.asano.herokuapp.com/#/).
 
 * [MVP List](https://github.com/jinfull/asano/wiki/MVP-List)
 * [Schema](https://github.com/jinfull/asano/wiki/Schema)
